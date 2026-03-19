@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARINA</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f0ece4;
+      font-family: 'Courier New', Courier, monospace;
+      height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      overflow: hidden;
+    }
+
+    header {
+      border-bottom: 3px solid #111;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header span {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #111;
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      position: relative;
+    }
+
+    .block {
+      border: 3px solid #111;
+      padding: 60px 80px;
+      position: relative;
+      background: #f0ece4;
+    }
+
+    .block::before {
+      content: '';
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      right: -6px;
+      bottom: -6px;
+      background: #111;
+      z-index: -1;
+    }
+
+    .label {
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #111;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(60px, 12vw, 140px);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.03em;
+      color: #111;
+      text-transform: uppercase;
+    }
+
+    .sub {
+      margin-top: 32px;
+      border-top: 2px solid #111;
+      padding-top: 20px;
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .sub .marker {
+      width: 10px;
+      height: 10px;
+      background: #111;
+      flex-shrink: 0;
+      position: relative;
+      top: -1px;
+    }
+
+    .sub p {
+      font-size: clamp(16px, 3vw, 28px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #111;
+    }
+
+    footer {
+      border-top: 3px solid #111;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer span {
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #111;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: #111;
+      border-radius: 50%;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span>Statement — 2026</span>
+    <span><span class="dot"></span></span>
+  </header>
+
+  <main>
+    <div class="block">
+      <span class="label">// for the record</span>
+      <h1>Marina</h1>
+      <div class="sub">
+        <div class="marker"></div>
+        <p>You are awesome</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>This is a fact</span>
+    <span>Not up for debate</span>
+  </footer>
+
+</body>
+</html>
